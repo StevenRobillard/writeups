@@ -4,16 +4,17 @@
 
 **Thème :** pwn.college
 
-- Concept appris : 
-- Commande ou outil découvert : 
-- Question ou point flou : 
-- Prochaine étape : 
+- Leçons apprises : 
+- Commandes ou outils découvert : 
+- Questions ou points flou : 
+- Prochaines étapes : 
 
-## 2027-01-02
+## 2027-01-01
 
-**Thème :**
+**Thème :** pwn.college
 
-- Concept appris : 
-- Commande ou outil découvert : 
-- Question ou point flou : 
-- Prochaine étape : 
+- Leçons apprises : 
+- Commandes ou outils découvert : 
+- Questions ou points flou : 
+- Prochaines étapes : 
+
