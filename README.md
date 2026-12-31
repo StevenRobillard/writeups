@@ -13,21 +13,6 @@ Ce dépôt documente ma progression en cybersécurité, avec un accent sur la pr
 - [pwn.college](https://pwn.college) : Internes Linux, reverse engineering, exploitation binaire
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) : Sécurité des applications web et tests d'intrusion
 
-# Cybersecurity Learning Portfolio
-
-This repository documents my progress in cybersecurity, with a focus on hands-on practice, methodology, and analytical reasoning.
-
-## Contents
-
-- **[EXERCISES.md](EXERCISES.md)**: Important hands-on exercises from pwn.college and PortSwigger, with my methodology and key takeaways.
-- **[CTF.md](CTF.md)**: Capture-the-flag challenge solutions with a detailed approach.
-- **[NOTES.md](NOTES.md)**: Daily cybersecurity learning journal.
-
-## Platforms
-
-- [pwn.college](https://pwn.college): Linux internals, reverse engineering, binary exploitation
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security): Web application security and penetration testing
-
 ---
 
 # Cybersecurity Learning Portfolio
@@ -36,9 +21,9 @@ This repository documents my progress in cybersecurity, with a focus on hands-on
 
 ## Contents
 
-- **[EXERCISES.md](EXERCISES.md)**: Important hands-on exercises from pwn.college and PortSwigger, with my methodology and key takeaways.
-- **[CTF.md](CTF.md)**: Capture-the-flag challenge solutions with a detailed approach.
-- **[NOTES.md](NOTES.md)**: Daily cybersecurity learning journal.
+- **[EXERCISES-EN.md](EXERCISES.md)**: Important hands-on exercises from pwn.college and PortSwigger, with my methodology and key takeaways.
+- **[CTF-EN.md](CTF.md)**: Capture-the-flag challenge solutions with a detailed approach.
+- **[NOTES-EN.md](NOTES.md)**: Daily cybersecurity learning journal.
 
 ## Platforms
 
