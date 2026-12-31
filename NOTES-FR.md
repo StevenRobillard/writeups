@@ -6,7 +6,7 @@
 
 - Leçons apprises : "Linux Luminarium" commencer. [De "Hello Hackers" a "Comprehending Commands"]
 - Commandes ou outils découvert : hello, echo, history, cd, cat, grep, diff, ls, touch, rm, mv, cp, mkdir, find, ln.
-- Difficultés surmonter: Les symlinks (hard et soft)
+- Difficultés surmontées: Les symlinks (hard et soft)
 - Prochaines étapes : Finir "Linux Luminarium"
 
 ## 2027-01-01
@@ -15,6 +15,6 @@
 
 - Leçons apprises : 
 - Commandes ou outils découvert : 
-- Difficultés surmonter:
+- Difficultés surmontées:
 - Prochaines étapes : 
 
