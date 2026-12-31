@@ -25,9 +25,9 @@ This repository documents my progress in cybersecurity, with a focus on hands-on
 
 ### Contents
 
-- **[EXERCISES-EN.md](EXERCISES.md)**: Important hands-on exercises from pwn.college and PortSwigger, with my methodology and key takeaways.
-- **[CTF-EN.md](CTF.md)**: Capture-the-flag challenge solutions with a detailed approach.
-- **[NOTES-EN.md](NOTES.md)**: Daily cybersecurity learning journal.
+- **[EXERCISES-EN.md](EXERCISES-EN.md)**: Important hands-on exercises from pwn.college and PortSwigger, with my methodology and key takeaways.
+- **[CTF-EN.md](CTF-EN.md)**: Capture-the-flag challenge solutions with a detailed approach.
+- **[NOTES-EN.md](NOTES-EN.md)**: Daily cybersecurity learning journal.
 
 ### Platforms
 
