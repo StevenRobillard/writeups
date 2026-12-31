@@ -2,7 +2,7 @@
 
 ## 2027-01-01
 
-**Focus:** pwn.college, Linux internals
+**Focus:** pwn.college
 
 - Concept learned: 
 - Command or tool discovered: 
