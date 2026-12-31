@@ -18,8 +18,6 @@
 # commandes ou payloads pertinents
 ```
 
-# Exercices
-
 ## [Nom de l'exercice] - [Module pwn.college ou lab PortSwigger]
 
 - **Plateforme :** pwn.college / PortSwigger
