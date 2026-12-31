@@ -6,7 +6,7 @@
 
 - Lessons learned: 
 - Commands or tools discovered: 
-- Questions or confusions: 
+- Difficulties: 
 - Next steps: 
 
 
@@ -16,6 +16,6 @@
 
 - Lessons learned: 
 - Commands or tools discovered: 
-- Questions or confusions: 
+- Difficulties: 
 - Next steps: 
 
