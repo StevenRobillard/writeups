@@ -1,20 +1,20 @@
 # Journal d'apprentissage
 
-## 2027-01-01
+## 2026-12-31
 
 **Thème :** pwn.college
 
-- Leçons apprises : 
-- Commandes ou outils découvert : 
-- Difficultés : 
-- Prochaines étapes : 
+- Leçons apprises : "Linux Luminarium" commencer. [De "Hello Hackers" a "Comprehending Commands"]
+- Commandes ou outils découvert : hello, echo, history, cd, cat, grep, diff, ls, touch, rm, mv, cp, mkdir, find, ln.
+- Difficultés surmonter: Les symlinks (hard et soft)
+- Prochaines étapes : Finir "Linux Luminarium"
 
 ## 2027-01-01
 
-**Thème :** pwn.college
+**Thème :** 
 
 - Leçons apprises : 
 - Commandes ou outils découvert : 
-- difficultés : 
+- Difficultés surmonter:
 - Prochaines étapes : 
 
