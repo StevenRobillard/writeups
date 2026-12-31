@@ -6,7 +6,7 @@ Ce dépôt documente ma progression en cybersécurité, avec un accent sur la pr
 
 ### Contenu
 
-- **[EXERCISES-FR.md](EXERCISES-FR.md)** : Exercices pratiques importants de pwn.college et PortSwigger, avec ma méthodologie et les points clés retenus.
+- **[EXERCICES-FR.md](EXERCICES-FR.md)** : Exercices pratiques importants de pwn.college et PortSwigger, avec ma méthodologie et les points clés retenus.
 - **[CTF-FR.md](CTF-FR.md)** : Résolutions de challenges de capture-the-flag avec la démarche détaillée.
 - **[NOTES-FR.md](NOTES-FR.md)** : Journal d'apprentissage quotidien en cybersécurité.
 
