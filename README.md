@@ -1,4 +1,4 @@
-# writeups STEVEN ROBILLARD FR
+# WRITEUPS STEVEN ROBILLARD FR
 
 EXERCICES:  Exercices pratiques importants de pwn.college et PortSwigger avec ma méthodologie et les points clés retenus.
 
@@ -8,7 +8,7 @@ NOTES: Journal d'apprentissage quotidien en cybersécurité.
 
 
 
-# writeups STEVEN ROBILLARD EN
+# WRITEUPS STEVEN ROBILLARD EN
 
 EXERCISES: Important hands-on exercises from pwn.college and PortSwigger, with my methodology and key takeaways.
 
