@@ -6,7 +6,7 @@
 
 - Leçons apprises : 
 - Commandes ou outils découvert : 
-- Questions ou points flou : 
+- Difficultés : 
 - Prochaines étapes : 
 
 ## 2027-01-01
@@ -15,6 +15,6 @@
 
 - Leçons apprises : 
 - Commandes ou outils découvert : 
-- Questions ou points flou : 
+- difficultés : 
 - Prochaines étapes : 
 
