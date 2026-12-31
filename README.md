@@ -1,17 +1,14 @@
-# WRITEUPS STEVEN ROBILLARD FR
+# Portfolio d'apprentissage en cybersécurité
 
-EXERCICES:  Exercices pratiques importants de pwn.college et PortSwigger avec ma méthodologie et les points clés retenus.
+Ce dépôt documente ma progression en cybersécurité, avec un accent sur la pratique concrète, la méthodologie et le raisonnement analytique.
 
-CTF: Résolutions de challenges de capture-the-flag avec la démarche détaillée.
+## Contenu
 
-NOTES: Journal d'apprentissage quotidien en cybersécurité.
+- **[EXERCISES-FR.md](EXERCISES-FR.md)** : Exercices pratiques importants de pwn.college et PortSwigger, avec ma méthodologie et les points clés retenus.
+- **[CTF-FR.md](CTF-FR.md)** : Résolutions de challenges de capture-the-flag avec la démarche détaillée.
+- **[NOTES-FR.md](NOTES-FR.md)** : Journal d'apprentissage quotidien en cybersécurité.
 
+## Plateformes
 
-
-# WRITEUPS STEVEN ROBILLARD EN
-
-EXERCISES: Important hands-on exercises from pwn.college and PortSwigger, with my methodology and key takeaways.
-
-CTF: Capture-the-flag challenge solutions with a detailed approach.
-
-NOTES: Daily cybersecurity learning journal.
+- [pwn.college](https://pwn.college) : Internes Linux, reverse engineering, exploitation binaire
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security) : Sécurité des applications web et tests d'intrusion
