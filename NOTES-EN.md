@@ -12,7 +12,7 @@
 
 ## 2027-01-01
 
-**Focus:** 
+**Focus:** pwn.college
 
 - Lessons learned: "Linux Luminarium continued. [From "Digesting documentation" to "Processes and Jobs"]
 - Commands or tools discovered: `man`, `help`, `*`, `?`, `[]`, `tab completion`, `>`, `>>`, `<`, `|`, `sed`, `tee`, `()`, `mkfifo`, `$`, `=`, `export`, `env`, `read`, `tr`, `"\n"`, `head`, `cut`, `sort`, `ps`, `kill`, `sleep`, `Ctrl+C`, `Ctrl+Z`, `fg`, `bg`, `&`, `$?`
@@ -21,7 +21,7 @@
 
 ## 2027-01-02
 
-**Focus:** 
+**Focus:** pwn.college
 
 - Lessons learned: 
 - Commands or tools discovered: 
