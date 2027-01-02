@@ -13,7 +13,7 @@
 
 **Thème :** 
 
-- Leçons apprises : "Linux Luminarium continuer. [De"Digesting documentation" a "Processes and Jobs"]
+- Leçons apprises : "Linux Luminarium continuer. [De "Digesting documentation" a "Processes and Jobs"]
 - Commandes ou outils découvert : `man`, `help`, `*`, `?`, `[]`, `tab completion`, `>`, `>>`, `<`, `|`, `sed`, `tee`, `()`, `mkfifo`, `$`, `=`, `export`, `env`, `read`, `tr`, `"\n"`, `head`, `cut`, `sort`, `ps`, `kill`, `sleep`, `Ctrl+C`, `Ctrl+Z`, `fg`, `bg`, `&`, `$?`
 - Difficultés surmontées: La substitution de processus
 - Prochaines étapes : Finir "Linux Luminarium"
